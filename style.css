@@ -1,0 +1,420 @@
+* {
+
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    sup,
+    tt,
+    var,
+    b,
+    u,
+    i,
+    center,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        font-size: 100%;
+        font: inherit;
+        vertical-align: baseline
+    }
+
+    article,
+    aside,
+    details,
+    figcaption,
+    figure,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    section {
+        display: block
+    }
+
+    html {
+        height: 100%
+    }
+
+    body {
+        line-height: 1
+    }
+
+    ol,
+    ul {
+        list-style: none
+    }
+
+    blockquote,
+    q {
+        quotes: none
+    }
+
+    blockquote:before,
+    blockquote:after,
+    q:before,
+    q:after {
+        content: '';
+        content: none
+    }
+
+    table {
+        border-collapse: collapse;
+        border-spacing: 0
+    }
+}
+
+
+header {
+    height: 800px;
+    width: 1920px;
+    background-image: url(img/bgc.jpg);
+}
+
+.nav-wrapper {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.nav-list {
+    display: flex;
+}
+
+.nav-item {
+    margin-right: 47px;
+    color: white;
+}
+
+.s-g-n {
+    display: flex;
+}
+
+.search-globe-en {
+    margin-right: 70px;
+}
+
+.en-rus {
+    margin-left: 15px;
+    color: white;
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    
+    height: 800px;
+    /*условно*/
+}
+.container1 {
+    display: flex;
+    margin-bottom: 30px;    
+}
+.container2 {
+    display: flex;
+       
+}
+
+
+.containers {
+   margin-right: 405px;
+   margin-top: 375px;
+    width: 540px;
+    height: 353px;
+}
+
+.block-item {
+    margin-right: 30px;
+    height: 148px;
+    width: 255px;
+
+}
+
+.blue {
+    background-color: #2378FC;
+}
+
+.green {
+    background-color: #30BCC9;
+}
+
+.yellow {
+    background-color: #FFC41E;
+}
+
+.red {
+    background-color: #F6404F;
+}
+
+.inCell {
+    color: white;
+
+}
+
+.inBlock {
+    width: 127px;
+    height: 88px;
+    padding-left: 40px;
+    padding-right: 88px;
+    padding-top: 30px;
+
+}
+
+
+
+.left-block {
+    width: 535px;
+    height: 224px;
+    margin-left: 403px;
+    margin-top: 256px;
+    /*условно*/
+    color: white;
+
+}
+
+.expo {}
+
+.expoTxt {
+    margin-top: 42px;
+    width: 338px;
+    height: 55px;
+    font-size: 20px;
+}
+
+.expoforumStr {
+
+    width: 420px;
+    height: 74px;
+    font-size: 45px;
+}
+
+
+.middle-one {
+    width: 1920px;
+    height: 426px;
+    background-color: #2378FC; 
+   
+}
+
+.side-menu-list {
+    width: 1114px;
+    height: 276px;
+    display: flex;
+    align-items: flex-start;
+    margin-right:408px; 
+    margin-left: 400px;  
+    
+}
+
+.rowFirst {
+    width: 205px;
+    height: 276px;
+    margin-right: 124px;
+    margin-top: 75px;
+
+    
+
+}
+
+.title-row {
+    color: white;
+    font-size: 25px;
+}
+
+.row-item {
+    color: white;
+    font-size: 15px;
+}
+
+.rowSecond {
+    width: 190px;
+    height: 239px;
+    margin-right: 119px;
+    margin-top: 75px;
+   
+}
+
+.rowTheard {
+    width: 188px;
+    height: 224px;
+    margin-right: 119px;
+    margin-top: 75px;
+    
+}
+
+.rowFour {
+    width: 169px;
+    height: 165px;
+    
+    margin-top: 75px;
+    
+    
+}
+
+.events {
+    width: 1920px;
+    height: 984px;
+    background-color: #FFC41E;
+}
+
+.list-tet {
+    display: flex;
+    margin-top: 75px;
+}
+
+.textUp-line {
+    height: 40px;
+    display: flex;
+
+}
+
+.text-item-left {
+    margin-left: 555px;
+    margin-top: 55px;
+    font-size: 30px;
+
+}
+
+.text-item-right {
+    margin-left: 362px;
+    margin-top: 55px;
+    font-size: 30px;
+
+}
+
+.ar {
+
+    margin-left: 15px;
+    margin-top: 55px;
+     
+
+}
+
+
+
+.eventsListUp{
+    display: flex;
+margin-left: 555px;
+}
+
+.eventsItem1 {
+    
+   margin-top: 170px;   
+}
+.eventsItem2 {
+   margin-left: 27px; 
+   margin-top: 170px;   
+}
+.eventsItem3{
+    margin-left: 27px;
+    margin-top: 170px;
+}
+.eventsListDown{
+    display: flex;
+
+margin-top: 40px;
+}
+.eventsItem4{
+margin-left: 555px;
+}
+.eventsItem5{
+    margin-left: 55px;
+}
+.eventsItem6{
+    margin-right: 362px;
+    margin-left: 27px;
+}
+
+.news{
+    width: 1920px;
+    height: 650px;
+    background-color: #FAF3E3;
+    
+}
+.ivIt {
+margin-top: 10px;   
+}
+
+
+
+
+.park{
+    width: 445px;
+    height: 215px;
+    margin-top: 75px;
+    margin-left: 405px;
+    
+}
