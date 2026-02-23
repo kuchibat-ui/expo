@@ -175,23 +175,25 @@ header {
 .bottom-nav {
     display: flex;
     justify-content: space-around;
-    
+
     height: 800px;
     /*условно*/
 }
+
 .container1 {
     display: flex;
-    margin-bottom: 30px;    
+    margin-bottom: 30px;
 }
+
 .container2 {
     display: flex;
-       
+
 }
 
 
 .containers {
-   margin-right: 405px;
-   margin-top: 375px;
+    margin-right: 405px;
+    margin-top: 375px;
     width: 540px;
     height: 353px;
 }
@@ -265,8 +267,8 @@ header {
 .middle-one {
     width: 1920px;
     height: 426px;
-    background-color: #2378FC; 
-   
+    background-color: #2378FC;
+
 }
 
 .side-menu-list {
@@ -274,9 +276,9 @@ header {
     height: 276px;
     display: flex;
     align-items: flex-start;
-    margin-right:408px; 
-    margin-left: 400px;  
-    
+    margin-right: 408px;
+    margin-left: 400px;
+
 }
 
 .rowFirst {
@@ -285,7 +287,7 @@ header {
     margin-right: 124px;
     margin-top: 75px;
 
-    
+
 
 }
 
@@ -304,7 +306,7 @@ header {
     height: 239px;
     margin-right: 119px;
     margin-top: 75px;
-   
+
 }
 
 .rowTheard {
@@ -312,16 +314,16 @@ header {
     height: 224px;
     margin-right: 119px;
     margin-top: 75px;
-    
+
 }
 
 .rowFour {
     width: 169px;
     height: 165px;
-    
+
     margin-top: 75px;
-    
-    
+
+
 }
 
 .events {
@@ -359,62 +361,224 @@ header {
 
     margin-left: 15px;
     margin-top: 55px;
-     
+
 
 }
 
 
 
-.eventsListUp{
+.eventsListUp {
     display: flex;
-margin-left: 555px;
+    margin-left: 555px;
 }
 
 .eventsItem1 {
-    
-   margin-top: 170px;   
+
+    margin-top: 170px;
 }
+
 .eventsItem2 {
-   margin-left: 27px; 
-   margin-top: 170px;   
-}
-.eventsItem3{
     margin-left: 27px;
     margin-top: 170px;
 }
-.eventsListDown{
+
+.eventsItem3 {
+    margin-left: 27px;
+    margin-top: 170px;
+}
+
+.eventsListDown {
     display: flex;
 
-margin-top: 40px;
+    margin-top: 40px;
 }
-.eventsItem4{
-margin-left: 555px;
+
+.eventsItem4 {
+    margin-left: 555px;
 }
-.eventsItem5{
+
+.eventsItem5 {
     margin-left: 55px;
 }
-.eventsItem6{
+
+.eventsItem6 {
     margin-right: 362px;
     margin-left: 27px;
 }
 
-.news{
+.ivIt {
+    margin-top: 10px;
+}
+.ivIt-title{
+    color: #F6404F;
+    font-size: 25px;
+}
+
+
+.news-total {
     width: 1920px;
     height: 650px;
     background-color: #FAF3E3;
-    
-}
-.ivIt {
-margin-top: 10px;   
+    display: flex;
 }
 
 
+.left {
+    margin-left: 405px;
+
+}
 
 
-.park{
+.park {
     width: 445px;
     height: 215px;
     margin-top: 75px;
+
+}
+
+.elka {
+    width: 445px;
+    height: 215px;
+    margin-top: 60px;
+
+}
+
+.news-items {
+    width: 113px;
+    height: 39px;
+    margin-top: 75px;
+    margin-left: 125px;
+    font-size: 30px;
+}
+
+.news {
+    width: 530px;
+    height: 120px;
+    display: flex;
+    margin-left: 125px;
+    margin-top: 30px;
+}
+
+.str {
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.data {
+    color: red;
+    margin-left: 30px;
+}
+
+.all-news {
+    width: 156px;
+    height: 27px;
+    margin-right: 404px;
+    margin-top: 80px;
+}
+
+.bottom {
+    width: 1920px;
+    height: 476px;
+    background-color: #30BCC9;
+    display: flex;
+}
+
+.bottom-row {
     margin-left: 405px;
-    
+
+
+
+}
+
+.aboutCompany {
+    width: 119px;
+    height: 153px;
+    margin-top: 60px;
+    display: flex;
+}
+
+.forOrganizators {
+
+    width: 197px;
+    height: 153px;
+    margin-top: 40px;
+}
+
+.bottom-row-2 {
+    margin-left: 88px;
+}
+
+.forExpo {
+    width: 163px;
+    height: 153px;
+    margin-top: 60px;
+}
+
+.forClients {
+    width: 163px;
+    height: 153px;
+    margin-top: 40px;
+
+}
+
+.bottom-row-3 {
+    margin-left: 122px;
+
+}
+
+.for-press {
+    width: 144px;
+    height: 124px;
+    margin-top: 60px;
+}
+
+.app {
+    width: 161px;
+    height: 162px;
+    margin-top: 40px;
+}
+
+.soc-icons {
+    width: 219px;
+    height: 82px;
+    margin-top: 60px;
+    margin-left: 141px;
+}
+
+.list-soc-icons {
+
+    display: flex;
+    justify-content: start;
+
+}
+
+.list-soc {
+    display: flex;
+    width: 219px;
+    height: 25px;
+
+}
+
+
+.icons {
+    margin-left: 30px;
+}
+
+.tittle {
+    color: #FFFFFF;
+    font-size: 23px;
+}
+
+.list-down {
+    color: #E0E0E0;
+    font-size: 13px;
+}
+
+.subcribe {
+    width: 255px;
+    height: 162px;
+    margin-top: 50px;
+    margin-left: 124px;
+
+
 }
